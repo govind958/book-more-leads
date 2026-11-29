@@ -4,6 +4,7 @@
 import { useState } from "react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+
 import {
   ArrowRight,
   ArrowUpRight,
@@ -14,13 +15,10 @@ import {
   Star,
   PhoneCall,
   Megaphone,
-  CalendarCheck,
   Zap,
-  ShieldCheck,
   MessageSquareText,
-  TrendingUp,
   Play,
-  Menu,
+  TrendingUp,
 } from "lucide-react";
 
 const features = [
@@ -36,7 +34,7 @@ const features = [
       "Built-in lead capture forms",
       "Instant lead notifications directly to your phone",
     ],
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "QIsHUMaLyz8",
     icon: Globe,
     label: "Professional Contractor Website",
     reverse: false,
@@ -53,7 +51,7 @@ const features = [
       "More opportunities to collect Google reviews",
       "Build trust with potential customers",
     ],
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "Y_bIE4OLTGU",
     icon: Star,
     label: "5-Star Magic Review Funnel",
     reverse: true,
@@ -70,7 +68,7 @@ const features = [
       "Start conversations without picking up",
       "Help prevent leads from going to competitors",
     ],
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "NZI9R5O57Cg",
     icon: PhoneCall,
     label: "Missed Call Text-Back System",
     reverse: false,
@@ -87,7 +85,7 @@ const features = [
       "Encourage customer referrals",
       "Promote repeat services and offers",
     ],
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "9V0HVsJJtSM",
     icon: Megaphone,
     label: "1-Click Marketing Campaigns",
     reverse: true,
@@ -104,7 +102,7 @@ const features = [
       "Automated customer communication",
       "Reputation and repeat-business tools",
     ],
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "gcI7mhX9bSM",
     icon: Zap,
     label: "The Lead to Job System",
     reverse: false,
@@ -115,25 +113,29 @@ const workflow = [
   {
     number: "01",
     title: "Capture",
-    description: "Customers discover your business and submit an inquiry.",
+    description:
+      "Customers discover your business and submit an inquiry.",
     icon: Globe,
   },
   {
     number: "02",
     title: "Respond",
-    description: "Get instant notifications and automated missed-call responses.",
+    description:
+      "Get instant notifications and automated missed-call responses.",
     icon: MessageSquareText,
   },
   {
     number: "03",
     title: "Build Trust",
-    description: "Collect reviews and stay connected with your customers.",
+    description:
+      "Collect reviews and stay connected with your customers.",
     icon: Star,
   },
   {
     number: "04",
     title: "Grow",
-    description: "Book more opportunities and bring customers back.",
+    description:
+      "Book more opportunities and bring customers back.",
     icon: TrendingUp,
   },
 ];
@@ -159,7 +161,7 @@ export default function Presentation() {
 
   return (
     <div className="min-h-screen bg-[#071426] text-white selection:bg-blue-500/30">
-      {/* Navbar */}
+      {/* NAVBAR */}
       <div className="relative z-50">
         <Navbar />
       </div>
@@ -167,7 +169,6 @@ export default function Presentation() {
       <main className="overflow-hidden">
         {/* HERO SECTION */}
         <section className="relative px-5 pb-20 pt-20 sm:px-8 sm:pb-28 sm:pt-28 lg:pt-32">
-          {/* Background effects */}
           <div className="pointer-events-none absolute left-1/2 top-0 h-[550px] w-[850px] -translate-x-1/2 rounded-full bg-blue-600/15 blur-[140px]" />
 
           <div className="relative mx-auto max-w-7xl">
@@ -216,41 +217,36 @@ export default function Presentation() {
                   <CheckCircle2 size={15} className="text-blue-400" />
                   Built for Contractors
                 </span>
+
                 <span className="flex items-center gap-2">
                   <CheckCircle2 size={15} className="text-blue-400" />
                   Automated Follow-Up
                 </span>
+
                 <span className="flex items-center gap-2">
                   <CheckCircle2 size={15} className="text-blue-400" />
                   One Connected System
                 </span>
               </div>
             </div>
-
-            {/* Hero Product Preview */}
-           
-
-
-
-
-
           </div>
         </section>
 
-        {/* INTRODUCTION */}
-      <section className="border-y border-white/[0.06] bg-[#0B1B30] px-5 py-0 sm:px-8 sm:py-0">
-
-</section>
-        {/* FEATURES */}
-        <section id="features" className="scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28">
+        {/* FEATURES SECTION */}
+        <section
+          id="features"
+          className="scroll-mt-20 px-5 py-20 sm:px-8 sm:py-28"
+        >
           <div className="mx-auto max-w-7xl">
             <div className="mx-auto mb-20 max-w-3xl text-center sm:mb-24">
               <p className="text-xs font-bold tracking-[0.2em] text-blue-400">
                 EVERYTHING WORKS TOGETHER
               </p>
+
               <h2 className="mt-5 text-3xl font-black tracking-tight sm:text-5xl">
                 Meet Your Lead-to-Job System.
               </h2>
+
               <p className="mt-5 text-sm leading-7 text-slate-400 sm:text-base">
                 Five powerful tools. One connected system. Designed to help
                 contractors manage leads and build stronger customer
@@ -266,19 +262,23 @@ export default function Presentation() {
                   <div
                     key={feature.number}
                     className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-20 ${
-                      feature.reverse ? "lg:[&>*:first-child]:order-2" : ""
+                      feature.reverse
+                        ? "lg:[&>*:first-child]:order-2"
+                        : ""
                     }`}
                   >
-                    {/* Feature Text */}
+                    {/* FEATURE CONTENT */}
                     <div>
                       <div className="mb-6 flex items-center gap-3">
                         <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-blue-400">
                           <Icon size={21} />
                         </div>
+
                         <div>
                           <p className="text-[10px] font-bold tracking-[0.18em] text-blue-400 sm:text-xs">
                             {feature.eyebrow}
                           </p>
+
                           <p className="mt-1 text-xs text-slate-500">
                             FEATURE {feature.number}
                           </p>
@@ -303,6 +303,7 @@ export default function Presentation() {
                               size={18}
                               className="mt-0.5 shrink-0 text-blue-400"
                             />
+
                             <span className="text-sm text-slate-300">
                               {benefit}
                             </span>
@@ -322,7 +323,7 @@ export default function Presentation() {
                       </button>
                     </div>
 
-                    {/* Video */}
+                    {/* VIDEO PREVIEW */}
                     <div className="relative">
                       <div className="absolute -inset-4 rounded-3xl bg-blue-500/[0.07] blur-2xl" />
 
@@ -331,6 +332,7 @@ export default function Presentation() {
                           <span className="text-xs font-semibold text-slate-300">
                             {feature.label}
                           </span>
+
                           <span className="rounded-full bg-blue-500/10 px-2.5 py-1 text-[10px] font-bold text-blue-300">
                             DEMO
                           </span>
@@ -339,6 +341,7 @@ export default function Presentation() {
                         <div className="relative aspect-video overflow-hidden rounded-xl bg-black">
                           {activeVideo === feature.number ? (
                             <iframe
+                              key={feature.youtubeId}
                               className="absolute inset-0 h-full w-full"
                               src={`https://www.youtube.com/embed/${feature.youtubeId}?autoplay=1&rel=0&modestbranding=1`}
                               title={feature.label}
@@ -347,19 +350,36 @@ export default function Presentation() {
                             />
                           ) : (
                             <button
-                              onClick={() => setActiveVideo(feature.number)}
+                              onClick={() =>
+                                setActiveVideo(feature.number)
+                              }
                               aria-label={`Play ${feature.label} video`}
-                              className="group absolute inset-0 flex w-full items-center justify-center bg-gradient-to-br from-[#102B50] via-[#102039] to-[#071426]"
+                              className="group absolute inset-0 flex w-full items-center justify-center bg-[#102039]"
                             >
-                              <div className="absolute inset-0 bg-blue-500/[0.05]" />
-                              <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/20 bg-blue-600 shadow-xl shadow-blue-600/30 transition duration-300 group-hover:scale-110 group-hover:bg-blue-500 sm:h-20 sm:w-20">
+                              {/* YOUTUBE THUMBNAIL */}
+                              <img
+                                src={`https://img.youtube.com/vi/${feature.youtubeId}/maxresdefault.jpg`}
+                                alt={`${feature.label} video preview`}
+                                className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                                onError={(e) => {
+                                  e.currentTarget.onerror = null;
+                                  e.currentTarget.src = `https://img.youtube.com/vi/${feature.youtubeId}/hqdefault.jpg`;
+                                }}
+                              />
+
+                              {/* DARK OVERLAY */}
+                              <div className="absolute inset-0 bg-black/30 transition group-hover:bg-black/45" />
+
+                              {/* PLAY BUTTON */}
+                              <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/30 bg-blue-600 shadow-xl shadow-blue-600/40 transition duration-300 group-hover:scale-110 group-hover:bg-blue-500 sm:h-20 sm:w-20">
                                 <Play
                                   size={29}
                                   fill="white"
                                   className="ml-1 text-white"
                                 />
                               </div>
-                              <span className="absolute bottom-5 text-xs font-semibold tracking-wider text-white/60">
+
+                              <span className="absolute bottom-5 text-xs font-semibold tracking-wider text-white">
                                 WATCH PRODUCT DEMO
                               </span>
                             </button>
@@ -370,6 +390,7 @@ export default function Presentation() {
                           <span className="text-[11px] text-slate-500">
                             BOOK MORE LEADS
                           </span>
+
                           <span className="text-[11px] font-bold text-blue-400">
                             {feature.number} / 05
                           </span>
@@ -383,59 +404,61 @@ export default function Presentation() {
           </div>
         </section>
 
-        {/* WORKFLOW */}
-        
+        {/* CALL TO ACTION */}
+        <section
+          id="get-started"
+          className="relative scroll-mt-20 overflow-hidden border-y border-[#00B4F0]/15 bg-[#0B1329] px-4 py-16 sm:px-6 sm:py-24 lg:px-8"
+        >
+          <div className="pointer-events-none absolute -right-20 top-0 h-72 w-72 rounded-full bg-[#1E40AF]/20 blur-[100px]" />
 
-        {/* COMPLETE SYSTEM */}
-       
+          <div className="pointer-events-none absolute -left-20 bottom-0 h-60 w-60 rounded-full bg-[#00B4F0]/10 blur-[100px]" />
 
-        {/* CTA */}
-        <section className="relative overflow-hidden border-y border-[#00B4F0]/15 bg-[#0B1329] px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-        <div className="pointer-events-none absolute -right-20 top-0 h-72 w-72 rounded-full bg-[#1E40AF]/20 blur-[100px]" />
-        <div className="pointer-events-none absolute -left-20 bottom-0 h-60 w-60 rounded-full bg-[#00B4F0]/10 blur-[100px]" />
+          <div className="relative mx-auto max-w-4xl text-center">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#22D3EE]">
+              One connected system
+            </p>
 
-        <div className="relative mx-auto max-w-4xl text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#22D3EE]">
-            One connected system
-          </p>
-          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            More opportunities.
-            <span className="mt-2 block text-[#22D3EE]">
-              Less leakage.
-            </span>
-          </h2>
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-[#CBD5E1] sm:text-lg">
-            Stop letting good opportunities disappear between the
-            first enquiry and the booked job.
-          </p>
+            <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
+              More opportunities.
+              <span className="mt-2 block text-[#22D3EE]">
+                Less leakage.
+              </span>
+            </h2>
 
-          <a
-            href="/growth"
-            className="mt-8 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-[#00B4F0] to-[#00D8F0] px-7 py-4 text-sm font-extrabold text-[#070B12] transition hover:brightness-110 sm:w-auto sm:text-base"
-          >
-            Book a Free Strategy Call
-            <ArrowRight className="h-5 w-5" />
-          </a>
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-[#CBD5E1] sm:text-lg">
+              Stop letting good opportunities disappear between the
+              first enquiry and the booked job.
+            </p>
 
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs text-[#94A3B8]">
-            <span className="flex items-center gap-2">
-              <Clock3 className="h-4 w-4 text-[#22D3EE]" />
-              20-minute call
-            </span>
-            <span className="flex items-center gap-2">
-              <Check className="h-4 w-4 text-[#22D3EE]" />
-              No pressure
-            </span>
-            <span className="flex items-center gap-2">
-              <Check className="h-4 w-4 text-[#22D3EE]" />
-              Discuss your goals
-            </span>
+            <a
+              href="/growth"
+              className="mt-8 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-[#00B4F0] to-[#00D8F0] px-7 py-4 text-sm font-extrabold text-[#070B12] transition hover:brightness-110 sm:w-auto sm:text-base"
+            >
+              Book a Free Strategy Call
+              <ArrowRight className="h-5 w-5" />
+            </a>
+
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs text-[#94A3B8]">
+              <span className="flex items-center gap-2">
+                <Clock3 className="h-4 w-4 text-[#22D3EE]" />
+                20-minute call
+              </span>
+
+              <span className="flex items-center gap-2">
+                <Check className="h-4 w-4 text-[#22D3EE]" />
+                No pressure
+              </span>
+
+              <span className="flex items-center gap-2">
+                <Check className="h-4 w-4 text-[#22D3EE]" />
+                Discuss your goals
+              </span>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
       </main>
 
-      {/* Footer */}
+      {/* FOOTER */}
       <Footer />
     </div>
   );
